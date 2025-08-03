@@ -1,0 +1,143 @@
+[
+  {
+    "id": 1,
+    "name": "Classic T-Shirt",
+    "price": 19.99,
+    "category": "Clothing",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSCxjP0uINYwpRbPi1Jcs8suveQdT3to070Q&s"
+  },
+  {
+    "id": 2,
+    "name": "Running Shoes",
+    "price": 59.99,
+    "category": "Footwear",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwyxC_qegAgEKeOWDt_xNypz-7xqai6BlCug&s"
+  },
+  {
+    "id": 3,
+    "name": "Leather Wallet",
+    "price": 25.5,
+    "category": "Accessories",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwHN8YJ0-n2eaV-TkJd5tRhuIDcOBABnEh6A&s"
+  },
+  {
+    "id": 4,
+    "name": "Smart Watch",
+    "price": 129.99,
+    "category": "Electronics",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3at9djqJaiA3hI2tnm6dfeo49e6QoCOxrog&s"
+  },
+  {
+    "id": 5,
+    "name": "Wireless Earbuds",
+    "price": 49.99,
+    "category": "Electronics",
+    "image": "https://ca.targus.com/cdn/shop/files/51205_0.jpg?v=1702335009"
+  },
+  {
+    "id": 6,
+    "name": "Hoodie Jacket",
+    "price": 39.99,
+    "category": "Clothing",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUon1wALqMEOEoc2WUb4MPGmeopfF26UF63w&s"
+  },
+  {
+    "id": 7,
+    "name": "Formal Shoes",
+    "price": 89.99,
+    "category": "Footwear",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMYoRR63K6SZ-qg-SID7aKqFwNfM1JKZ2eJQ&s"
+  },
+  {
+    "id": 8,
+    "name": "Sunglasses",
+    "price": 15.75,
+    "category": "Accessories",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpYzyfOfY3JyPtCWWumg3ECh3a1Gf3WTM30Q&s"
+  },
+  {
+    "id": 9,
+    "name": "Gaming Mouse",
+    "price": 35.0,
+    "category": "Electronics",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSB5_aQ2OC8nSx2neAKCTjp9mL6sf1T5cqCBQ&s"
+  },
+  {
+    "id": 10,
+    "name": "Backpack",
+    "price": 29.99,
+    "category": "Accessories",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRY-tWt4uQ_qlTqg9bci_9uD06IHoGcr3MVkA&s"
+  },
+  {
+    "id": 11,
+    "name": "Jeans",
+    "price": 49.5,
+    "category": "Clothing",
+    "image": "https://scene7.zumiez.com/is/image/zumiez/product_main_medium/Empyre-Tori-Billie-Wash-Skate-Jeans-_348325.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Slippers",
+    "price": 12.99,
+    "category": "Footwear",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpCoN3io3t5gI5545IAmJtF4gPTFQ8-xBduw&s"
+  },
+  {
+    "id": 13,
+    "name": "Bluetooth Speaker",
+    "price": 45.0,
+    "category": "Electronics",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQIVdmuKwkC3mFFm_VP5Hq_6YweroJZFXA-WQ&s"
+  },
+  {
+    "id": 14,
+    "name": "Cap",
+    "price": 10.0,
+    "category": "Accessories",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR63pvduL6xf8LCjMyUvPx3NtqySGCRWTdnyw&s"
+  },
+  {
+    "id": 15,
+    "name": "Laptop Sleeve",
+    "price": 20.99,
+    "category": "Accessories",
+    "image": "https://zouk.co.in/cdn/shop/products/Back_0016_Layer129.jpg?v=1677670793"
+   
+  },
+  {
+    "id": 16,
+    "name": "Graphic Tee",
+    "price": 22.0,
+    "category": "Clothing",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGgq0fTnAfTGDjtuy0k8m8U9bbcv9G7Xzdpw&s"
+  },
+  {
+    "id": 17,
+    "name": "Sandals",
+    "price": 18.49,
+    "category": "Footwear",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSKXCLDUPXi7sohOoSVP9gmaDDqwPxmsdq4PA&s"
+  },
+  {
+    "id": 18,
+    "name": "Headphones",
+    "price": 58.0,
+    "category": "Electronics",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-xhvy92XrAtvxzPNgjS61Rb3o_Fhvtpk2nw&s"
+  },
+  {
+    "id": 19,
+    "name": "Scarf",
+    "price": 16.5,
+    "category": "Accessories",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3xrlkvu6VgeWPdl2hsBEqpgKeKZuI7VokgA&s"
+  },
+  {
+    "id": 20,
+    "name": "Sneakers",
+    "price": 75.0,
+    "category": "Footwear",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnL_cFvQZuojTiZHkOS6h5iXiecML18vCSqQ&s"
+  }
+]
